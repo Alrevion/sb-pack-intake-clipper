@@ -1,9 +1,9 @@
 {
   "name": "sb-intake-clipper",
   "type": "intake",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "core": ">=0.4 <0.5",
-  "description": "Raw-first intake для исходных клипов и заметок: raw/<domain>/ и staging; без облачной обработки.",
+  "description": "Raw-first intake for original clips and notes under raw/<domain>/ and staging; no cloud processing.",
   "executes": false,
   "permissions": {
     "network": false,

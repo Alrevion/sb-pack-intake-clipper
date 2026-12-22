@@ -1,17 +1,17 @@
 # sb-intake-clipper
 
-Содержит правила и шаблон для сохранения исходного клипа или заметки в `raw/<domain>/` без облачной обработки и автоматического извлечения текста.
+Rules and a template for saving an original clip or note under `raw/<domain>/` without cloud processing or automatic text extraction.
 
-## Правила
+## Rules
 
-- Сначала сохраните оригинал без изменений в `raw/<domain>/`.
-- Облачное extraction запрещено; локальная обработка возможна только после сохранения оригинала и с разрешения владельца.
-- Черновики `seed` и `observed` кладите в `staging/` для проверки.
-- Никогда не создавайте из этого intake атомы с `verified`.
+- Save the original unchanged under `raw/<domain>/` first.
+- Cloud extraction is prohibited; local processing is allowed only after saving the original and with owner approval.
+- Put `seed` and `observed` drafts in `staging/` for review.
+- Never create `verified` atoms from this intake.
 
-## Файлы
+## Files
 
-- `plugins/intakes/sb-intake-clipper/` — манифест, права доступа и правила intake;
-- `templates/clipper/raw-note.md` — шаблон исходной заметки с полями source и original content.
+- `plugins/intakes/sb-intake-clipper/` — plugin manifest, permissions, and intake rules;
+- `templates/clipper/raw-note.md` — source note template with source and original content fields.
 
-Пак декларативный: без исполняемого кода. Шаблоны и правила используются пользователем или агентом; автоматических записей в `memory/` нет.
+This is a declarative pack with no executable code. Users or agents apply the templates and rules; there are no automatic writes to `memory/`.

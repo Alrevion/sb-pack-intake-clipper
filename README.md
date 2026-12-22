@@ -1,17 +1,17 @@
 # sb-pack-intake-clipper
 
-Содержит правила и шаблон для сохранения исходного клипа или заметки в `raw/<domain>/` без облачной обработки и автоматического извлечения текста.
+Rules and a template for saving an original clip or note under `raw/<domain>/` without cloud processing or automatic text extraction.
 
-`extraction: none` означает, что пак только помогает разложить исходник по папкам. Он не скачивает страницы, не транскрибирует аудио и не преобразует содержимое автоматически.
+`extraction: none` means the pack only helps file source material. It does not download pages, transcribe audio, or transform content automatically.
 
-## Что установится
+## What gets installed
 
-- `plugins/intakes/sb-intake-clipper/` — манифест, права доступа и правила intake;
-- `templates/clipper/raw-note.md` — шаблон исходной заметки с полями source и original content.
+- `plugins/intakes/sb-intake-clipper/` — plugin manifest, permissions, and intake rules;
+- `templates/clipper/raw-note.md` — source note template with source and original content fields.
 
-## Установка
+## Installation
 
-Из официального реестра SBP:
+From the official SBP registry:
 
 ```bash
 sb install alrevion/sb-pack-intake-clipper /path/to/vault
@@ -19,31 +19,31 @@ sb check /path/to/vault
 sb doctor /path/to/vault
 ```
 
-Можно установить локальный каталог вместо реестра:
+You can also install a local directory instead of the registry:
 
 ```bash
 sb install /path/to/sb-pack-intake-clipper /path/to/vault
 ```
 
-Release-архив также поддерживается через `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
+A release archive is also supported through `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
 
-## Как пользоваться
+## Usage
 
-1. Сохраните исходный клип или заметку в `raw/<domain>/`, используя `raw-note.md` как шаблон.
-2. Затем попросите агента подготовить черновики `seed`/`observed` в `staging/` для ручной проверки.
-3. Не помещайте в пак пароли, токены, ключи, credentials или персональные данные.
+1. Save the original clip or note under `raw/<domain>/`, using `raw-note.md` as the template.
+2. Then ask an agent to prepare `seed`/`observed` drafts in `staging/` for manual review.
+3. Never include passwords, tokens, keys, credentials, or personal data in the pack.
 
-Подробные правила и поля шаблонов: `plugins/**/USAGE.md`.
+Detailed rules and template fields: `plugins/**/USAGE.md`.
 
-## Важно
+## Important
 
-- Сначала сохраните оригинал без изменений в `raw/<domain>/`.
-- Облачное extraction запрещено; локальная обработка возможна только после сохранения оригинала и с разрешения владельца.
-- Черновики `seed` и `observed` кладите в `staging/` для проверки.
-- Никогда не создавайте из этого intake атомы с `verified`.
+- Save the original unchanged under `raw/<domain>/` first.
+- Cloud extraction is prohibited; local processing is allowed only after saving the original and with owner approval.
+- Put `seed` and `observed` drafts in `staging/` for review.
+- Never create `verified` atoms from this intake.
 
-## Лицензия
+## License
 
 PolyForm Noncommercial License 1.0.0. Required Notice: Copyright (c) 2026 Alrevion
-(https://alrevion.com). Коммерческая лицензия: `COMMERCIAL-LICENSE.md`
+(https://alrevion.com). Commercial licensing: see `COMMERCIAL-LICENSE.md`
 (`team@alrevion.com`).
