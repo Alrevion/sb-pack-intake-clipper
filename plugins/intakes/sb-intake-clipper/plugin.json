@@ -1,0 +1,27 @@
+{
+  "name": "sb-intake-clipper",
+  "type": "intake",
+  "version": "0.1.0",
+  "core": ">=0.4 <0.5",
+  "description": "Raw-first intake for clipped pages and notes with local-only or no extraction.",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": [
+      "raw/",
+      "staging/"
+    ]
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "failure_policy": "fail-open",
+  "hooks": [
+    "events"
+  ],
+  "emits": [
+    "seed",
+    "observed"
+  ],
+  "extraction": "none"
+}
