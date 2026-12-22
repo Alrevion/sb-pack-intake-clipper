@@ -1,0 +1,8 @@
+{
+  "pack": "sb-pack-intake-clipper",
+  "version": "0.1.1",
+  "installs": [
+    "plugins/intakes/sb-intake-clipper",
+    "templates/clipper"
+  ]
+}
